@@ -1,0 +1,202 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Hear the word and identify the correct diphthong used for making the long “e” sound",
+    "Q_sound": "./sound/sheep.mp3",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Hear the word and identify the correct diphthong used for making the long “e” sound",
+    "Q_sound": "./sound/leap.mp3",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Hear the word and identify the correct diphthong used for making the long “e” sound",
+    "Q_sound": "./sound/teacher.mp3",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Hear the word and identify the correct diphthong used for making the long “e” sound",
+    "Q_sound": "./sound/heating.mp3",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Hear the word and identify the correct diphthong used for making the long “e” sound",
+    "Q_sound": "./sound/freedom.mp3",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Hear the word and identify the correct diphthong used for making the long “e”, short “e” or the “a” sound",
+    "Q_sound": "./sound/fleet.mp3",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Hear the word and identify the correct diphthong used for making the long “e”, short “e” or the “a” sound",
+    "Q_sound": "./sound/bread.mp3",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Hear the word and identify the correct diphthong used for making the long “e”, short “e” or the “a” sound",
+    "Q_sound": "./sound/steak.mp3",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Hear the word and identify the correct diphthong used for making the long “e”, short “e” or the “a” sound",
+    "Q_sound": "./sound/street.mp3",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Hear the word and identify the correct diphthong used for making the long “e”, short “e” or the “a” sound",
+    "Q_sound": "./sound/treaty.mp3",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Fill in the blank to complete the spelling with the correct diphthong:<br> CH_SE",
+    "Q_sound": "",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Fill in the blank to complete the spelling with the correct diphthong:<br> TR_T",
+    "Q_sound": "",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Fill in the blank to complete the spelling with the correct diphthong:<br> GR_TING",
+    "Q_sound": "",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Fill in the blank to complete the spelling with the correct diphthong:<br> F_ST",
+    "Q_sound": "",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Fill in the blank to complete the spelling with the correct diphthong:<br> L_FY",
+    "Q_sound": "",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Fill in the blank to complete the spelling with the correct diphthong:<br> FL_T",
+    "Q_sound": "",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Fill in the blank to complete the spelling with the correct diphthong:<br> FR_LY",
+    "Q_sound": "",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Fill in the blank to complete the spelling with the correct diphthong:<br> _GLE",
+    "Q_sound": "",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Fill in the blank to complete the spelling with the correct diphthong:<br> GL_M",
+    "Q_sound": "",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Fill in the blank to complete the spelling with the correct diphthong:<br> PL_SENT",
+    "Q_sound": "",
+    "options": [
+      { "text": "ee", "audio": "" },
+      { "text": "ea", "audio": "" }
+    ],
+    "correct": 1
+  }
+]
